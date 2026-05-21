@@ -1,0 +1,63 @@
+/* ExpenseForm.css */
+
+.expesne-form {
+  display: flex;
+}
+
+.add-expense {
+  width: 400px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.add-expense h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #222;
+}
+
+.add-expense span {
+  color: #777;
+  font-size: 14px;
+}
+
+.expsens-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ipt-expense {
+  padding: 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.ipt-expense:focus {
+  border-color: #ef5350;
+  box-shadow: 0 0 5px rgba(239, 83, 80, 0.3);
+}
+
+.add-btn {
+  padding: 12px;
+  background-color: #ef5350;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #e53935;
+}
